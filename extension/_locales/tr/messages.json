@@ -1,0 +1,14 @@
+{
+  "extensionDescription": {
+    "message": "Bu sekmedeki herkese açık yayınları bulun ve WatchParty ile açın. EksiiDev tarafından geliştirilen açık kaynak yazılım."
+  },
+  "watchFromSource": {
+    "message": "Bu yayını kaynağından izle"
+  },
+  "watchFromSourceShort": {
+    "message": "Kaynağından izle"
+  },
+  "tagline": {
+    "message": "Yayın oynatıcısı"
+  }
+}

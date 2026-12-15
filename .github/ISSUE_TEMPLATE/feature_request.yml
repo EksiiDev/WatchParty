@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose a new player adapter, streaming protocol enhancement, or workflow improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem or Use Case
+      description: Explain the live streaming or player workflow this feature would improve.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the expected UX, player adapter selector, or engine behavior.
+    validations:
+      required: true

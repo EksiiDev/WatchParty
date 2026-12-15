@@ -1,0 +1,47 @@
+name: Bug Report
+description: Report a playback, detection, control injection, or build issue in WatchParty.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        **Privacy reminder:** Never paste private authentication tokens, cookies, signed stream URLs,
+        or secret POST payloads into public GitHub issues. Redact sensitive values before submitting.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & Version
+      placeholder: "e.g. Chrome 134 / Edge 134 / Brave 1.76 (Windows 11)"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - In-page player button injection
+        - Stream detection (HLS / DASH / MPEG-TS)
+        - Request context (Auth / Referer / Origin / POST payload)
+        - WatchParty source player playback / latency
+        - Toolbar popup / settings
+        - Build / Packaging
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open website player ...
+        2. Click WatchParty control button ...
+        3. Observe behavior ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs Actual Behavior
+      placeholder: Describe what you expected to happen and what actually happened.
+    validations:
+      required: true

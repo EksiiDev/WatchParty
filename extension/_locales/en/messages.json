@@ -1,0 +1,14 @@
+{
+  "extensionDescription": {
+    "message": "Find public streams in the current tab and open them in the WatchParty player. Open-source software by EksiiDev."
+  },
+  "watchFromSource": {
+    "message": "Watch this stream from source"
+  },
+  "watchFromSourceShort": {
+    "message": "Watch from source"
+  },
+  "tagline": {
+    "message": "Stream player"
+  }
+}

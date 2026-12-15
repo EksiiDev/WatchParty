@@ -1,0 +1,81 @@
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-sans/700.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+:root {
+  width: 396px;
+  --wp-bg: #0B0C0E;
+  --wp-surface: #121417;
+  --wp-surface-elevated: #191C21;
+  --wp-surface-hover: #22262D;
+  --wp-border: #262A32;
+  --wp-border-strong: #363C47;
+  --wp-text: #F1F3F5;
+  --wp-text-secondary: #A2AAB6;
+  color-scheme: dark;
+  background: var(--wp-bg);
+}
+
+body {
+  margin: 0;
+  color: var(--wp-text);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  font-synthesis: none;
+}
+
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--wp-border-strong) transparent;
+}
+
+/* Keep long stream addresses from expanding the Radix measuring element. */
+[data-radix-scroll-area-viewport] > div {
+  table-layout: fixed;
+  width: 100%;
+}
+
+.segment {
+  position: relative;
+  display: grid;
+  place-items: center;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  min-width: 30px;
+  min-height: 26px;
+  padding: 0 6px;
+  color: var(--wp-text-secondary);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.segment:hover {
+  color: var(--wp-text);
+}
+
+.segment:has(:checked) {
+  background: var(--wp-surface-hover);
+  border-color: var(--wp-border-strong);
+  color: var(--wp-text);
+}
+
+.segment:has(:focus-visible) {
+  outline: 2px solid var(--wp-text-secondary);
+  outline-offset: 1px;
+}
